@@ -1,16 +1,16 @@
 [component]
 name = "SigmaOS-linux-aether"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "SigmaOS Linux Aether - Native theming engine (omacom/aether parity)"
-upstream = []
+upstream = ["https://github.com/omacom/aether"]
 
 [contract]
-provides = ["component"]
+provides = ["theme-palettes", "config-gen", "color-math"]
 depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests"
+test_evidence = "cargo test: 8 tests pass (colors, palette, renders)"
 next_milestone = "Hardware and runtime integration"
