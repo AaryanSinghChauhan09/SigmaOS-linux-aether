@@ -3,8 +3,8 @@ name = "SigmaOS-linux-aether"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS Linux Aether - Native theming engine (omacom/aether parity)"
-upstream = ["https://github.com/omacom/aether"]
+description = "SigmaOS Linux Aether - Native theming engine (AaryanSinghChauhan09/aether parity)"
+upstream = ["https://github.com/AaryanSinghChauhan09/aether"]
 
 [contract]
 provides = ["theme-palettes", "config-gen", "color-math"]

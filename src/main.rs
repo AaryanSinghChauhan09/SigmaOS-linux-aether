@@ -1,4 +1,4 @@
-//! aether — Omarchy-style theming CLI.
+//! aether — SigmaOS-style theming CLI.
 
 use sigmaos_linux_aether::{Palette, Theme, hex_to_rgb, render_hyprland, render_terminal, render_waybar};
 

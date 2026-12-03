@@ -1,6 +1,6 @@
 //! SigmaOS-linux-aether component.
 //!
-//! Rust implementation of `omacom/aether`: "native Omarchy theming made
+//! Rust implementation of `AaryanSinghChauhan09/aether`: "native SigmaOS theming made
 //! easy" (upstream: Go tool generating theme configs).
 //!
 //! This port implements the theme domain model: color palettes (wall-
