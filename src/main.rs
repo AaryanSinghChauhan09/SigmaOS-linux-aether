@@ -6,7 +6,7 @@ use sigmaos_linux_aether::{
 
 fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
-    let accent = args.get(0).map(|s| s.as_str()).unwrap_or("#3b82f6");
+    let accent = args.first().map(|s| s.as_str()).unwrap_or("#3b82f6");
     let color = match hex_to_rgb(accent) {
         Ok(c) => c,
         Err(e) => {

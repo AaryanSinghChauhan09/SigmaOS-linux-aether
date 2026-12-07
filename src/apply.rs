@@ -4,7 +4,7 @@
 //! configs and setting the wallpaper. This port models that: render each
 //! fragment to its target path under a config root (defaults to $HOME).
 
-use std::path::{Path, PathBuf};
+use std::path::PathBuf;
 
 use crate::theme::{render_hyprland, render_terminal, render_waybar, Theme};
 
@@ -23,9 +23,9 @@ pub struct ThemeTarget {
     pub wallpaper: PathBuf,
 }
 
-impl ThemeTarget {
+impl Default for ThemeTarget {
     /// Default target under `$HOME/.config`.
-    pub fn default() -> Self {
+    fn default() -> Self {
         let home = PathBuf::from(std::env::var("HOME").unwrap_or_else(|_| "/tmp".into()));
         let root = home.join(".config");
         Self {
@@ -36,7 +36,9 @@ impl ThemeTarget {
             config_root: root,
         }
     }
+}
 
+impl ThemeTarget {
     /// Target under an arbitrary config root (for tests).
     pub fn under(root: impl Into<PathBuf>) -> Self {
         let root = root.into();
