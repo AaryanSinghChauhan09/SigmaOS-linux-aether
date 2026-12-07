@@ -1,13 +1,18 @@
 //! aether — SigmaOS-style theming CLI.
 
-use sigmaos_linux_aether::{Palette, Theme, hex_to_rgb, render_hyprland, render_terminal, render_waybar};
+use sigmaos_linux_aether::{
+    hex_to_rgb, render_hyprland, render_terminal, render_waybar, Palette, Theme,
+};
 
 fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
     let accent = args.get(0).map(|s| s.as_str()).unwrap_or("#3b82f6");
     let color = match hex_to_rgb(accent) {
         Ok(c) => c,
-        Err(e) => { eprintln!("aether: {e}"); std::process::exit(1); }
+        Err(e) => {
+            eprintln!("aether: {e}");
+            std::process::exit(1);
+        }
     };
     let theme = Theme {
         name: "custom".into(),

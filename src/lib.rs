@@ -15,7 +15,7 @@ pub mod color;
 pub mod error;
 pub mod theme;
 
-pub use color::{Color, Palette, hex_to_rgb, rgb_to_hex};
+pub use apply::{apply_theme, plan_apply, PlannedWrite, ThemeTarget};
+pub use color::{hex_to_rgb, rgb_to_hex, Color, Palette};
 pub use error::AetherError;
-pub use apply::{PlannedWrite, ThemeTarget, apply_theme, plan_apply};
-pub use theme::{Theme, ThemeSet, render_hyprland, render_terminal, render_waybar};
+pub use theme::{render_hyprland, render_terminal, render_waybar, Theme, ThemeSet};

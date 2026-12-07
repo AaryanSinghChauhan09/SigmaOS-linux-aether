@@ -99,9 +99,21 @@ impl Palette {
         let dark = l < 0.6;
         Self {
             accent,
-            bg: if dark { accent.shade(0.12) } else { Color::new(250, 250, 250) },
-            fg: if dark { Color::new(245, 245, 245) } else { Color::new(30, 30, 30) },
-            surface: if dark { accent.shade(0.2) } else { Color::new(230, 230, 230) },
+            bg: if dark {
+                accent.shade(0.12)
+            } else {
+                Color::new(250, 250, 250)
+            },
+            fg: if dark {
+                Color::new(245, 245, 245)
+            } else {
+                Color::new(30, 30, 30)
+            },
+            surface: if dark {
+                accent.shade(0.2)
+            } else {
+                Color::new(230, 230, 230)
+            },
             danger: Color::new(220, 60, 60),
             success: Color::new(60, 180, 90),
         }

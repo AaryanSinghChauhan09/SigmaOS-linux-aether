@@ -78,7 +78,10 @@ pub fn plan_apply(theme: &Theme, target: &ThemeTarget) -> Vec<PlannedWrite> {
 }
 
 /// Apply a theme: create parent dirs and write all config files.
-pub fn apply_theme(theme: &Theme, target: &ThemeTarget) -> Result<Vec<PathBuf>, crate::AetherError> {
+pub fn apply_theme(
+    theme: &Theme,
+    target: &ThemeTarget,
+) -> Result<Vec<PathBuf>, crate::AetherError> {
     let mut written = Vec::new();
     for w in plan_apply(theme, target) {
         if let Some(parent) = w.path.parent() {
