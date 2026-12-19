@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-aether-maintenance
-description: Maintain SigmaOS-linux-aether (system): SigmaOS Linux Aether - Native theming engine (AaryanSinghChauhan09/aether parity)
+description: "Maintain SigmaOS-linux-aether (system): SigmaOS Linux Aether - Native theming engine (AaryanSinghChauhan09/aether parity)"
 ---
 
 # SigmaOS-linux-aether Maintenance & Parity Skill
