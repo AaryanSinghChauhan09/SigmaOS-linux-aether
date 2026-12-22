@@ -4,7 +4,7 @@ SigmaOS Linux Aether - Native theming engine (AaryanSinghChauhan09/aether parity
 
 ## Component contract
 
-- **Provides:** theme-palettes, config-gen, color-math
+- **Provides:** `theme-palettes`, `config-gen`, `color-math`
 - **Maturity:** Implemented
 - **Language:** rust
 
