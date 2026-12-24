@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-linux-aether
-- **Description:** SigmaOS Linux Aether - Native theming engine (AaryanSinghChauhan09/aether parity)
+- **Description:** Linux Aether - Native theming engine (AaryanSinghChauhan09/aether parity)
 - **Implementation:** Rust — 7 source file(s), ~518 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** chore: declare GPL-3.0-or-later license in manifest (2026-12-23)
-- **Working tree:** clean
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 
